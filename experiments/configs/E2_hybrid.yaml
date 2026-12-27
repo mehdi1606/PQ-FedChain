@@ -1,0 +1,7 @@
+experiment: E2
+stack: hybrid
+reps: 30
+warmup: 50
+n_hospitals: [4, 8, 16, 32]
+model_dims: [14, 100000]
+committee_sizes: [4, 7, 10, 16]

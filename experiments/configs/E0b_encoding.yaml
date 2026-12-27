@@ -1,0 +1,7 @@
+experiment: E0b encoding range (exploratory, Addendum B amendment; review item F12)
+fl:
+  rounds: 50
+  epochs: 5
+  batch: 32
+  lr: 0.05
+  l2: 0.001

@@ -1,0 +1,3 @@
+experiment: E3v2 (exploratory, Addendum A)
+n_hospitals: [4, 8, 16, 32]
+hardforks: [prague, cancun]

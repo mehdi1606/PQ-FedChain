@@ -1,0 +1,8 @@
+experiment: E1
+stack: pq
+fl:
+  rounds: 50
+  epochs: 5
+  batch: 32
+  lr: 0.05
+  l2: 0.001

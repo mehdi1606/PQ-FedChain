@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.deps/
+contracts/evm/node_modules/
+experiments/runs/*/stdout.log
+experiments/runs/*/stderr.log
